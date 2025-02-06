@@ -11,7 +11,7 @@ Questions
 
 Prototyping Material
 * MDF
-* 3D prints for small junctions (screws, etc)
+* 3D prints for small junctions (screws, threaded inserts, etc)
 * [Instamorph](https://instamorph.com/)
 * [Themoplastic / Worbla ](https://www.modulor.de/thibra-thermoplastische-modellierplatte-glatt.html)
 * [Sintra / Forex in EU](https://youtu.be/38KNnaqgLi8?si=clWtLLxT-pWa8FJt&t=87)
