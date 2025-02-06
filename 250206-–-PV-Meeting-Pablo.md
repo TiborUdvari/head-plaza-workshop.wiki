@@ -28,6 +28,7 @@ Curriculum
 Deliverables
 * Technical rider
 * Visualisation 3D
+* Installation in space with scale
 * Plans 
 * Description
 * Medias (images, vidéos, etc)
