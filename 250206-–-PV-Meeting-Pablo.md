@@ -18,7 +18,7 @@ Prototyping Material
 * Armature – fil de fer etc.
 
 Curriculum
-* Fusion Recap – Using Components -> [`process`](https://int.studio/works/die-essential-interactive-windows-display/)
+* Fusion Recap – Using Components -> [`process`](https://player.vimeo.com/video/716091901)
 * Git Recap - How to create a static website with Git ?
 * Planning project - How to plan project (retro planning, budget, etc)
 * How to expo plug-and-play setup (autolaunch, etc)
