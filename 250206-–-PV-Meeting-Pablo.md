@@ -22,7 +22,7 @@ Curriculum
 * Git Recap - How to create a static website with Git ?
 * Planning project - How to plan project (retro planning, budget, etc) -> [Example](https://docs.google.com/document/d/1sDBkE7SMr0mNzVs3LuPPQbJm1-xO4hqjgdtbWPR451I/edit?usp=sharing)
 * How to expo plug-and-play setup (autolaunch, etc)
-* Filming Day
+* (Filming Day)
 * Test Day
 
 Deliverables
