@@ -23,3 +23,11 @@ Curriculum
 * Filming Day
 * Test Day
 
+Deliverables
+* Technical rider
+* Visualisation 3D
+* Plans 
+* Description
+* Medias (images, vidéos, etc)
+
+
