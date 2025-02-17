@@ -18,6 +18,7 @@ Prototyping Material
 * Armature – fil de fer etc.
 
 Curriculum
+* Group of two students. 
 * Fusion Recap – Using Components -> [Process](https://player.vimeo.com/video/716091901)
 * Git Recap - How to create a static website with Git ?
 * Planning project - How to plan project (retro planning, budget, etc) -> [Example](https://docs.google.com/document/d/1sDBkE7SMr0mNzVs3LuPPQbJm1-xO4hqjgdtbWPR451I/edit?usp=sharing)
